@@ -1,4 +1,4 @@
-# Especificações
+# Requisitos
 
 Cliente:
 * Fazer login (Por registo ou rede social)
@@ -48,3 +48,7 @@ Sistema:
 * Estatísticas para gestão do estabelecimento:
  * Previsão do movimento da clientela.
  * Informações adicionais sobre dashboard, festas, promoções, etc.
+
+# Use Cases
+
+* 
