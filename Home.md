@@ -1,0 +1,1 @@
+Este projeto visa uma melhor relação entre os jovens, entre os 18-38 anos de idade, e os estabelecimentos de restauração e bebidas. A ideia base é a criação de uma plataforma em que os clientes, os jovens, pudessem planear as suas saídas adequadamente e atempadamente, por sua vez beneficiando os estabelecimentos com os requisitos necessários para um bom funcionamento.
