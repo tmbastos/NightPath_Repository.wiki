@@ -51,4 +51,8 @@ Sistema:
 
 # Use Cases
 
-* 
+![Image 1](http://i.imgur.com/5kmb4iI.jpg)
+
+# Diagrama de Classes
+
+![Image 2](http://i.imgur.com/AxKbxny.jpg)
