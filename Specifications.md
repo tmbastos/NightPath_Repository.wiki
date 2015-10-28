@@ -56,3 +56,11 @@ Sistema:
 # Diagrama de Classes
 
 ![Image 2](http://i.imgur.com/AxKbxny.jpg)
+
+# Diagramas de Atividades
+
+![Image 3](http://i.imgur.com/lza13lz.jpg)
+
+![Image 4](http://i.imgur.com/tvlaNti.jpg)
+
+![Image 5](http://i.imgur.com/pLjlnHJ.jpg)
