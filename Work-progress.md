@@ -7,3 +7,7 @@ Para manter o grupo organizado vamos adicionar tarefas ao nosso gráfico de Gant
  - Foi-nos proposto refazer as wireframes relativas ao nosso projecto, porém, a tarefa ainda não foi finalizada.
 
  - Criação e configuração de um repositório no GitHub, onde posteriormente, foi criada uma WIKI com quatro páginas.
+
+**28/10**
+
+Hoje finalizamos o planeamento
