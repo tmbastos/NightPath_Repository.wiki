@@ -10,4 +10,8 @@ Para manter o grupo organizado vamos adicionar tarefas ao nosso gráfico de Gant
 
 **28/10**
 
-Depois de todo o sofrimento e sangue derramado conseguimos finalizar o planeamento das tarefas para o nosso projeto
+Depois de todo o sofrimento e sangue derramado conseguimos finalizar o planeamento das tarefas para o nosso projeto.
+
+**02/11**
+
+Hoje 
